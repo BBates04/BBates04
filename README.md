@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Brekern Bates (Any)
 
-<!--
-**BBates04/BBates04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an Msci Computer Science student at the University of Nottingham with a focus on systems architecture, functional programming, and robotics. 
 
-Here are some ideas to get you started:
+## Academic Integrity & Archive Policy
+To comply with the University of Nottingham's academic integrity policies, all past coursework repositories (2023–2027) are maintained in a **private master archive**. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+While the source code for these projects is not publicly available to prevent plagiarism, I am happy to provide:
+* **Architectural overviews** and design patterns used.
+* **Live technical walkthroughs** during interviews.
+* **Verification of contribution** for group-based projects.
+upon request; see my contact details below.
+
+---
+
+## Technical Toolkit
+* **Experienced with** JavaScript/TypeScript (including React), Haskell, Python 3 (including NumPy and Pandas), Java, Kotlin (including Jetpack Compose)
+* **Familiar with** HTML, CSS, C#, C, SQL/SQLite, ARM Assembly.
+* **Interests:** Functional programming, Compiler design, Smart things and robotics, Human-AI interaction, Board games as software
+
+---
+
+## University Technical Inventory
+| Year | Focus Areas | Key Technologies |
+| :--- | :--- | :--- |
+| **Year 1** | Systems & Architecture, Programming Paradigms | ANSI C, Java, ARM Assembly, HTML/CSS/JS |
+| **Year 2** | Robotics, HCI, Software Engineering Group Projects, Functional Programming, Formal Logic | Python, ROS, Lean 3 and 4, Haskell, TypeScript w/ React |
+| **Year 3** | Dissertation: TTRPG Systems as DSLs for Android, HAI, Compilers, Malware Analysis, Cryptography | Kotlin w/ Jetpack Compose, x86 Review, ANTLR4 |
+| **Year 4** | To be completed! |
+
+---
+
+**Contact details**
+* Email: brektbates@gmail.com
+* [LinkedIn](www.linkedin.com/in/brekern-bates-494a21367)
