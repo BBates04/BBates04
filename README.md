@@ -2,14 +2,14 @@
 
 I am an Msci Computer Science student at the University of Nottingham with a focus on systems architecture, functional programming, and robotics. 
 
-## Academic Integrity & Archive Policy
-To comply with the University of Nottingham's academic integrity policies, all past coursework repositories (2023–2027) are maintained in a **private master archive**. 
+## Academic Integrity & Archive
+To comply with the University of Nottingham's academic integrity policies, all past coursework repositories (2023–2027) are maintained in a private archive. 
 
 While the source code for these projects is not publicly available to prevent plagiarism, I am happy to provide:
 * **Architectural overviews** and design patterns used.
 * **Live technical walkthroughs** during interviews.
 * **Verification of contribution** for group-based projects.
-upon request; see my contact details below.
+upon request; see my [contact details](#Contact-details) below.
 
 ---
 
@@ -30,6 +30,6 @@ upon request; see my contact details below.
 
 ---
 
-**Contact details**
-* Email: brektbates@gmail.com
-* [LinkedIn](www.linkedin.com/in/brekern-bates-494a21367)
+### Contact Details
+* **Email**: brektbates@gmail.com
+* [**LinkedIn**](www.linkedin.com/in/brekern-bates-494a21367)
